@@ -1,25 +1,25 @@
-#Building Wands Wiki.
+# Building Wands Wiki.
 
 For version 2.1+
 
-##Modes
+## Modes
 
-###Directional mode
+### Directional mode
 
-###Row/Column mode
+### Row/Column mode
 
-###Fill mode
+### Fill mode
 
-###Area mode
+### Area mode
 
-###Line Mode
+### Line Mode
 
-###Circle Mode
+### Circle Mode
 
-###Copy mode
+### Copy mode
 
-###Paste mode
+### Paste mode
 
-##Keybindings
+## Key Bindings
 
-###Destroy Blocks
+### Destroy Blocks
