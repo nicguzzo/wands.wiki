@@ -6,6 +6,8 @@ For version 2.1+
 
 ### Directional mode
 
+[[/img/01_direction.jpg|DirectionMode]]
+
 ### Row/Column mode
 
 ### Fill mode
@@ -21,5 +23,6 @@ For version 2.1+
 ### Paste mode
 
 ## Key Bindings
+
 
 ### Destroy Blocks
