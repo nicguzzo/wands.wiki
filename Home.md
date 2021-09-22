@@ -10,6 +10,9 @@ For version 2.1+
 
 ### Row/Column mode
 
+[[/img/02_row.jpg|DirectionMode]]
+[[/img/03_col.jpg|DirectionMode]]
+
 ### Fill mode
 
 ### Area mode
